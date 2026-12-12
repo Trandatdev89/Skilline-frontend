@@ -113,18 +113,18 @@ const createApiRequest = (baseUrl: any): AxiosInstance => {
     }
 
     // 423 - Account đăng nhập từ thiết bị khác
-    if (error.response?.status === 1019) {
+    if (error.response?.status === 423) {
       window.location.href = '/login'
       AlertService.error('Error', 'Account is logged in from another device')
     }
 
     // 403 - Forbidden
-    if (error.response?.status === 1013) {
+    if (error.response?.status === 403) {
       AlertService.error('Error', 'You do not have permission to access this resource')
     }
 
     // 500 - Server error
-    if (error.response?.status === 9999) {
+    if (error.response?.status === 500) {
       AlertService.error('Server Error', 'Something went wrong, please try again later')
     }
 
