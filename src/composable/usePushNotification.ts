@@ -2,7 +2,7 @@ import { ref } from 'vue'
 import axios from 'axios'
 
 
-const API_URL = 'http://localhost:8080/api/push'
+const API_URL = `${import.meta.env.VITE_API_LOCAL}/api/push`
 
 const usePushNotification = () => {
 

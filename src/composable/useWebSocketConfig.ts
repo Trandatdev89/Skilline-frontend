@@ -11,7 +11,7 @@ export const useWebSocketConfig = () => {
     return new Promise((resolve, reject) => {
 
       client = new Client({
-        webSocketFactory: () => new SockJS('http://localhost:8080/ws', null, {
+        webSocketFactory: () => new SockJS(`${import.meta.env.VITE_API_LOCAL}/ws`, null, {
           transports: ['websocket', 'xhr-streaming', 'xhr-polling']
         }),
         debug: (msg) => console.log('STOMP:', msg),

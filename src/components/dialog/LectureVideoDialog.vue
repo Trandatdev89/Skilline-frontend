@@ -105,7 +105,7 @@
         responsive: true,
         height: 500,
         sources: [{
-          src: `http://localhost:8080/api/file/stream/${props.videoId}/master.m3u8`,
+          src: `${import.meta.env.VITE_API_LOCAL}/api/file/stream/${props.videoId}/master.m3u8`,
           type: 'application/x-mpegURL'
         }]
       })

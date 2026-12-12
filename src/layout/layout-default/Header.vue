@@ -138,7 +138,7 @@
   }
 
   const sendPushNoti = async () => {
-    await axios.post('http://localhost:8080/api/push/send', null, {
+    await axios.post(`${import.meta.env.VITE_API_LOCAL}/api/push/send`, null, {
       params: {
         userId: userId,
         title: 'Test Notification',
