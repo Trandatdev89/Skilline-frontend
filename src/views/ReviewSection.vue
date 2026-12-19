@@ -19,7 +19,7 @@
       </div>
 
       <div v-else-if="reviews.length === 0" class="review-section__empty">
-        <el-empty description="Chưa có đánh giá nào. Hãy là người đầu tiên!" :image-size="80" />
+        <el-empty description="Nhập đánh giá của bạn vào cho chúng tôi!" :image-size="80" />
       </div>
 
       <template v-else>
